@@ -1,7 +1,7 @@
 class Solution:
     def rob(self, nums: list[int]) -> int:
 
-        t = [-1] * (len(nums)+1)
+        t = [-1] * (len(nums))
         def solve(i):
             
             if i>=len(nums):
